@@ -15,3 +15,14 @@ app.add_middleware(
 @app.get("/")
 def read_root():
     return {"message": "Hello from the Omarchy Python Backend!"}
+
+# Create a new route that returns a list of 3 random superhero names
+@app.get("/superheroes")
+def get_superheroes():
+    return {
+        "roster": [
+            "Superman",
+            "Wonder Woman",
+            "Batman"
+        ]
+    }
